@@ -23,9 +23,9 @@ html.dark {
   --border-strong: #2e323c;
   --fg: #f4f4f5;
   --fg-muted: #a1a1aa;
-  --fg-subtle: #71717a;
-  --accent: #6366f1;
-  --accent-hover: #818cf8;
+  --fg-subtle: #85858f;
+  --accent: #818cf8;
+  --accent-hover: #a5b4fc;
   --accent-soft: rgba(99, 102, 241, 0.12);
   color-scheme: dark;
 }

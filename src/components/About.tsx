@@ -3,7 +3,7 @@ import { Section } from "./Section";
 
 export function About() {
   return (
-    <Section id="about" label="01 / About" title="About Me">
+    <Section id="about" title="About me">
       <div className="max-w-2xl space-y-4 text-base leading-relaxed text-fg-muted">
         {aboutParagraphs.map((paragraph, index) => (
           <p key={index}>{paragraph}</p>

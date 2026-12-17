@@ -5,7 +5,6 @@ export function Education() {
   return (
     <Section
       id="education"
-      label="04 / Education"
       title="Education & Certifications"
     >
       <div className="space-y-8 border-l border-border pl-5 sm:pl-6">

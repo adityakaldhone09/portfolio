@@ -7,7 +7,6 @@ export function Contact() {
   return (
     <Section
       id="contact"
-      label="05 / Contact"
       title="Let's build something meaningful."
     >
       <div className="max-w-xl">
